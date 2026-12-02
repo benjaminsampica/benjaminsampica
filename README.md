@@ -9,11 +9,11 @@
 
 [Wizard | -1 To Roll](https://github.com/benjaminsampica/benjaminsampica/issues/new?title=roll%7Cwizard&body=Just+click+%27Create%27.)
 ### LAST ROLL BY
-[MaximeRumpler](https://www.github.com/MaximeRumpler) - as a warrior rolled a 21!
+[Akashmishra1209](https://www.github.com/Akashmishra1209) - as a warrior rolled a 19!
 
 |Class|Count|
 |-|-|
-|Warrior|883|
+|Warrior|884|
 |Cleric|650|
 |Rogue|817|
 |Wizard|740|
@@ -24,7 +24,7 @@
 |22|51
 |21|146
 |20|118
-|19|132
+|19|133
 |18|150
 |17|162
 |16|142
