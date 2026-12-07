@@ -1,4 +1,4 @@
 ﻿warrior|885,
-cleric|650,
+cleric|651,
 rogue|819,
 wizard|740
